@@ -1,6 +1,6 @@
 ! Title: Merged Ad Block List
-! Last updated: 2026-12-26 05:31:16 UTC
-! Total rules: 276464
+! Last updated: 2026-12-26 12:47:10 UTC
+! Total rules: 276478
 
 *-ad.sm.cn*
 *-ad.video.yximgs.com*
@@ -11132,6 +11132,7 @@
 ||ad.nachtagenten.de^
 ||ad.napilapcsoport.hu^
 ||ad.naver.com^
+||ad.nbxskeji.com^
 ||ad.near-place.com^
 ||ad.net-c.com^
 ||ad.net-tool.jp^
@@ -43191,6 +43192,7 @@
 ||c.fr.msn.com^
 ||c.future888.net^
 ||c.gazetevatan.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.globalphytoplankton.com^
 ||c.gmtrack.com^
@@ -43448,6 +43450,7 @@
 ||c2shb.pubgw.yahoo.com^
 ||c2vodqlmy.com^
 ||c2y82fkyv.com^
+||c3.gdt.qq.com^
 ||c3.wildwolf.name^
 ||c317acaa11.28dafd89fb.com^
 ||c319tpiw462o.segops.madisonspecs.com^
@@ -181141,6 +181144,7 @@
 ||report.qqweb.qq.com^
 ||report.reachit.network^
 ||report.senzia.cc^
+||report.shunchangzhixing.com^
 ||report.starshort.online^
 ||report.syzs.qq.com^
 ||report.tantanapp.com^
@@ -189097,6 +189101,7 @@
 ||sdk-06.moengage.com^
 ||sdk-101.moengage.com^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-analytics-vpc-1a-lb.prado.co^
 ||sdk-analytics-web.cloud.itau.com.br^
 ||sdk-analytics.inlocomedia.com^
@@ -189192,6 +189197,7 @@
 ||sdkconnect121.st^
 ||sdkconnecter.com^
 ||sdkeu.ssp.taxssp.com^
+||sdkg.fancyapi.com^
 ||sdkgw.us1.twilio.com^
 ||sdkinit.taobao.com^
 ||sdkl.info^
@@ -196847,6 +196853,7 @@
 ||sf4567w2a56q.branch.salesfloor.net^
 ||sf5q8gbnve37.branch.salesfloor.net^
 ||sf5yzh4yqz.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||sfa.standardfusion.com^
 ||sfads.osdn.com^
 ||sfajfu.boulanger.com^
@@ -227809,6 +227816,7 @@
 ||static.everythingnevada.com^
 ||static.extvlabs.com^
 ||static.fa-mag.com^
+||static.fancyapi.com^
 ||static.fast-bid.com^
 ||static.fd-api.com^
 ||static.felixads.com^
@@ -241164,6 +241172,7 @@
 ||tm.sanibagno.it^
 ||tm.sfa.fr^
 ||tm.shipshape.dk^
+||tm.sigmob.cn^
 ||tm.slotmoebler.dk^
 ||tm.stats.home24.de^
 ||tm.stresslessdogs.com^
@@ -249823,6 +249832,7 @@
 ||tst14netreal.com^
 ||tst16infra.com^
 ||tst39.net.mydays.de^
+||tstatic.66mobi.com^
 ||tste.startribune.com^
 ||tstmh.eatmezcla.com^
 ||tstncdlspmvbc.space^
@@ -252335,6 +252345,7 @@
 ||ulndk.shopyogastrong.com^
 ||ulockergg.top^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulog.gifshow.com^
 ||ulog.imap.baidu.com^
 ||ulog.ksapisrv.com^
@@ -253339,6 +253350,7 @@
 ||union.china.com.cn^
 ||union.dangdang.com^
 ||union.duizhuang.com^
+||union.eff.qq.com^
 ||union.ijinshan.com^
 ||union.macoms.la^
 ||union.mi.com^
@@ -255766,6 +255778,7 @@
 ||v.dengbaozx.cn^
 ||v.dlski.space^
 ||v.e7002.com^
+||v.gdt.qq.com^
 ||v.ipinfo.io^
 ||v.jntxst.cn^
 ||v.kidoz.net^
@@ -255897,6 +255910,7 @@
 ||v3cdn.net^
 ||v3ekghfm2l.com^
 ||v3i5xkrqgj.data.adobedc.net^
+||v3mi.gdt.qq.com^
 ||v3pnvck24.com^
 ||v4-lm.adukwai.com^
 ||v4.vivayoha.com.br^
