@@ -1,7 +1,11 @@
 ! Title: Merged Ad Block List
-! Last updated: 2026-12-28 16:09:05 UTC
-! Total rules: 276202
+! Last updated: 2026-12-29 01:42:02 UTC
+! Total rules: 276494
 
+*-ad.sm.cn*
+*-ad.video.yximgs.com*
+*-ad.wtzw.com*
+*-be-pack-sign.pglstatp-toutiao.com*
 /^(\S+\.)?(webstats?|swebstats?|mywebstats?)\./
 /^(\S+\.)?11599[\da-z]{2,20}\.com$/
 /^(\S+\.)?5551[0-9]{3}\.com?$/
@@ -6929,6 +6933,7 @@
 ||a.zrnora.rs^
 ||a.zuowenxuan.cn^
 ||a.zxcvads.com^
+||a0.app.xiaomi.com^
 ||a005hakt6.com^
 ||a00s.net^
 ||a01057011258.com^
@@ -8710,6 +8715,7 @@
 ||aahamarketing.hubinternational.com^
 ||aahcnrijhuwhq.space^
 ||aahvz.top^
+||aaid.umeng.com^
 ||aainfo.anz.co.nz^
 ||aainwekolbdzo.site^
 ||aaislmjkjcxov.site^
@@ -10852,6 +10858,7 @@
 ||ad.donanimhaber.com^
 ||ad.doorigo.co.kr^
 ||ad.doubanio.com^
+||ad.doubleclick.net^
 ||ad.douga-kan.com^
 ||ad.download.cnet.com^
 ||ad.doyouad.com^
@@ -11125,6 +11132,7 @@
 ||ad.nachtagenten.de^
 ||ad.napilapcsoport.hu^
 ||ad.naver.com^
+||ad.nbxskeji.com^
 ||ad.near-place.com^
 ||ad.net-c.com^
 ||ad.net-tool.jp^
@@ -11248,6 +11256,7 @@
 ||ad.setn.com^
 ||ad.sexplex.com^
 ||ad.sg.kslawin.com^
+||ad.shenshiads.com^
 ||ad.shinjuku-mens-chuoh.com^
 ||ad.shobo.cn^
 ||ad.shunchangzhixing.com^
@@ -11963,6 +11972,7 @@
 ||adclear.net^
 ||adclerks.com^
 ||adclick.com^
+||adclick.g.doubleclick.net^
 ||adclick.lt^
 ||adclick.pk^
 ||adclick.tencentmusic.com^
@@ -12284,6 +12294,7 @@
 ||adexofiles.ir^
 ||adexone.com^
 ||adexp.chinaliftoff.io^
+||adexp.liftoff.io^
 ||adexpert.cz^
 ||adexpo.tencentmusic.com^
 ||adexpose.com^
@@ -12714,6 +12725,7 @@
 ||adm.sina.com.cn^
 ||adm.wattpad.com^
 ||adm.xmfish.com^
+||adm.zhangyuyidong.cn^
 ||adm.zookingsoft.com^
 ||adm2.autoimg.cn^
 ||adm3.autoimg.cn^
@@ -13688,6 +13700,7 @@
 ||ads.adctv.com^
 ||ads.adex.com.ua^
 ||ads.adfluxsp.com^
+||ads.adfunlink.com^
 ||ads.adinmotech.com^
 ||ads.adlinkcenter.com^
 ||ads.admatrix.vn^
@@ -14332,6 +14345,7 @@
 ||ads.informator.ua^
 ||ads.ingoodhealth.co.za^
 ||ads.injersey.com^
+||ads.inmobi.com^
 ||ads.inpost.pl^
 ||ads.inq.com^
 ||ads.inselradio.com^
@@ -14734,6 +14748,7 @@
 ||ads.psd2html.com^
 ||ads.pta-in-love.de^
 ||ads.publicdisgrace.com^
+||ads.pubmatic.com^
 ||ads.puglia.it^
 ||ads.qoraplatform.com^
 ||ads.queendom.com^
@@ -14809,6 +14824,7 @@
 ||ads.seducio.com^
 ||ads.sepetteknoloji.com^
 ||ads.sereduc.com^
+||ads.servebom.com^
 ||ads.service.kugou.com^
 ||ads.sesaab.it^
 ||ads.sexandsubmission.com^
@@ -15792,6 +15808,7 @@
 ||adserver.twitpic.com^
 ||adserver.ugo.nl^
 ||adserver.umi.ru^
+||adserver.unityads.unity3d.com^
 ||adserver.upb.ro^
 ||adserver.van.net^
 ||adserver.vanso.com^
@@ -15846,6 +15863,7 @@
 ||adservice.hepsiburada.com^
 ||adservice.kugou.com^
 ||adservice.sbs.co.kr^
+||adservice.sigmob.cn^
 ||adservice.tohsoft.com^
 ||adservicemedia.dk^
 ||adserviceretry.kugou.com^
@@ -15989,7 +16007,9 @@
 ||adsmg.fanfox.net^
 ||adsmind.apdcdn.tc.qq.com^
 ||adsmind.gdtimg.com.tcdn.qq.com^
+||adsmind.gdtimg.com^
 ||adsmind.ugdtimg.com.tcdn.qq.com^
+||adsmind.ugdtimg.com^
 ||adsmis.duxiaoman.com^
 ||adsmmgp.com^
 ||adsmo.ru^
@@ -16142,6 +16162,7 @@
 ||adstracking.apps.zing.vn^
 ||adstract.com^
 ||adstraininggrandson.com^
+||adstrategy.biz.weibo.com^
 ||adstream.cardboardfish.com^
 ||adstreamer.ru^
 ||adstroop.com^
@@ -16364,6 +16385,8 @@
 ||adtrack.unext.jp^
 ||adtrack.voicestar.com^
 ||adtrack.xiaojukeji.com^
+||adtracker.adfunlink.com^
+||adtracker.medproad.com^
 ||adtracker.site^
 ||adtracker.toolscdn.com^
 ||adtrackeraa.com^
@@ -16454,6 +16477,7 @@
 ||adv-adplatform.ru^
 ||adv-adserver.com^
 ||adv-analytics-collector.videograph.ai^
+||adv-api.shenshiads.com^
 ||adv-decision-service.tikkie.me^
 ||adv-dns.service.paloaltonetworks.com^
 ||adv-ettoday.cdn.hinet.net^
@@ -16941,6 +16965,9 @@
 ||adx-api.jinmo.tech^
 ||adx-back.syzzm.top^
 ||adx-bid.tianzhuobj.com^
+||adx-bj-req.anythinktech.com^
+||adx-bj.anythinktech.com^
+||adx-cn.anythinktech.com^
 ||adx-core.youku.com^
 ||adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn^
 ||adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn^
@@ -16964,10 +16991,12 @@
 ||adx-op-ru.heytapmobile.com^
 ||adx-op-sg.heytapmobile.com^
 ||adx-open-service.youku.com^
+||adx-os.anythinktech.com^
 ||adx-os.bridgeoos.com^
 ||adx-saas.advlion.com^
 ||adx-sg.ads.heytapmobi.com^
 ||adx-static.ksosoft.com^
+||adx-strategy-api-cn.statisticslinks.com^
 ||adx-t.com^
 ||adx-track.bluexad.ai^
 ||adx-u-in.heytapmobile.com^
@@ -16975,9 +17004,11 @@
 ||adx.36kr.com^
 ||adx.4strokemedia.com^
 ||adx.ads.heytapmobi.com^
+||adx.ads.oppomobile.com^
 ||adx.adwangmai.com^
 ||adx.adxglobal.com^
 ||adx.ameba.jp^
+||adx.anythinktech.com^
 ||adx.apicgate.com^
 ||adx.apiok.net^
 ||adx.appsdk.com.cn^
@@ -17010,6 +17041,7 @@
 ||adx.timesdaily.com^
 ||adx.timewit.cn^
 ||adx.trackrsad.com^
+||adx.tuia.cn^
 ||adx.vn^
 ||adx.ws^
 ||adx.xemvtv.net^
@@ -17062,6 +17094,7 @@
 ||adxr.zum.com^
 ||adxscope.com^
 ||adxserve.com^
+||adxserver.ad.cmvideo.cn^
 ||adxsource.com^
 ||adxsrve.com^
 ||adxsrver.com^
@@ -18008,6 +18041,7 @@
 ||afrivryheidx-ai.com^
 ||afront.io^
 ||afroquant.net^
+||afs.googlesyndication.com^
 ||afs.googleusercontent.com^
 ||afsanalytics.com^
 ||afsrepair.com^
@@ -18271,6 +18305,7 @@
 ||agmtrk.com^
 ||agmvwgwhgpnyu.online^
 ||agn.aty.snmsohu.aisee.tv^
+||agn.aty.sohu.com^
 ||agnelbehung.com^
 ||agnes.scloud.lfengmobile.com^
 ||agnes.travelpro.ca^
@@ -19994,7 +20029,10 @@
 ||alocdn.com^
 ||aloftcracking.com^
 ||aloftriottomato.com^
+||alog.umeng.com^
 ||alogiansear.com^
+||alogsus.umeng.com^
+||alogus.umeng.com^
 ||aloha.musicallin.nl^
 ||alohafromdeer.com^
 ||alohamiles.com^
@@ -21671,6 +21709,7 @@
 ||analytics.adfera.de^
 ||analytics.adfreetime.com^
 ||analytics.adjust-digital.com^
+||analytics.adjust.cn^
 ||analytics.adk.de^
 ||analytics.adliners.de^
 ||analytics.admetrics360.com^
@@ -25363,6 +25402,7 @@
 ||analytics.ravanallc.com^
 ||analytics.ravelz.com^
 ||analytics.ravetel.com^
+||analytics.rayjump.com^
 ||analytics.raywhitecommercialsc.com^
 ||analytics.rca.fr^
 ||analytics.rcore.cz^
@@ -27154,6 +27194,7 @@
 ||android.bcfads.com^
 ||android.bigresource.com^
 ||android.bugly.prod01.amer.cros.wr.pvp.net^
+||android.bugly.qq.com^
 ||android.bugly.tencent.com^
 ||android.giveapp.jp^
 ||android.push.126.net^
@@ -27924,12 +27965,15 @@
 ||api-access.pangolin-sdk-toutiao-b.com.bytedns1.com^
 ||api-access.pangolin-sdk-toutiao-b.com.queniuyk.com^
 ||api-access.pangolin-sdk-toutiao-b.com.w.cdngslb.com^
+||api-access.pangolin-sdk-toutiao-b.com^
 ||api-access.pangolin-sdk-toutiao.com.bytedns1.com^
 ||api-access.pangolin-sdk-toutiao.com.queniuyk.com^
 ||api-access.pangolin-sdk-toutiao.com.w.cdngslb.com^
+||api-access.pangolin-sdk-toutiao.com^
 ||api-access.pangolin-sdk-toutiao1.com.bytedns1.com^
 ||api-access.pangolin-sdk-toutiao1.com.queniuiq.com^
 ||api-access.pangolin-sdk-toutiao1.com.w.cdngslb.com^
+||api-access.pangolin-sdk-toutiao1.com^
 ||api-access.pangolin-sdk-toutiao2.com^
 ||api-access.pangolin-sdk-toutiao3.com^
 ||api-access.pangolin-sdk-toutiao4.com^
@@ -28025,6 +28069,7 @@
 ||api-gsads.gameservices.io^
 ||api-h.outgrow.co^
 ||api-hotmart-tracking-manager.hotmart.com^
+||api-htp.beizi.biz^
 ||api-id.cdo.heytapmobile.com^
 ||api-id.game.heytapmobi.com^
 ||api-id.theme.heytapmobi.com^
@@ -28115,6 +28160,7 @@
 ||api.ad.logic-prod.viasat.io^
 ||api.ad.logic-test.viasat.io^
 ||api.ad.logic.viasat.io^
+||api.ad.xiaomi.com^
 ||api.ad.xv555.com^
 ||api.ad.yipinread.com^
 ||api.ada-cloud.com^
@@ -28202,6 +28248,7 @@
 ||api.antibanads.com^
 ||api.antihalitose.site^
 ||api.antivademecum.marcosbritoo.com^
+||api.anythinktech.com^
 ||api.apicesaude.com^
 ||api.apiok.net.iberostar.com^
 ||api.apm.cn^
@@ -28211,6 +28258,7 @@
 ||api.app.xtudoreceitas.com^
 ||api.appanee.com^
 ||api.appodeal.com^
+||api.aqyad.com^
 ||api.aramalikian.com^
 ||api.archdesigncad.com.br^
 ||api.archshop.com.br^
@@ -28524,6 +28572,7 @@
 ||api.e-pfg.ca^
 ||api.e-toys.cn^
 ||api.e.boohoo.com^
+||api.e.kuaishou.com^
 ||api.e.next.co.uk^
 ||api.e.nextdirect.com^
 ||api.e.oasisfashion.com^
@@ -28640,6 +28689,7 @@
 ||api.fratini.com.br^
 ||api.fraytreinamentos.com.br^
 ||api.ftaquisicoes.com.br^
+||api.fu.xcultur.com^
 ||api.fueltech.com.br^
 ||api.fueltech.net^
 ||api.fullbeautystore.com^
@@ -28715,6 +28765,7 @@
 ||api.hospitaldabaleia.org.br^
 ||api.hostfuru.com^
 ||api.hpesquadrias.com.br^
+||api.htp.hubcloud.com.cn^
 ||api.hugemedia.cz^
 ||api.hybrid.xiaomi.com^
 ||api.hydrablast.com.br^
@@ -29243,6 +29294,7 @@
 ||api.squirtatomico.com^
 ||api.srceprirode.rs^
 ||api.ssp.adoceans.com^
+||api.ssp.xcultur.com^
 ||api.ssp.zxrtb.com^
 ||api.stahlhart.com.br^
 ||api.startbeglobal.com^
@@ -29407,6 +29459,7 @@
 ||api.xmpush.xiaomi.com^
 ||api.xtracker.com.br^
 ||api.yaridimoveis.com.br^
+||api.yfanads.com^
 ||api.yidaomobi.com^
 ||api.youandmebrasil.com^
 ||api.youineventos.com.br^
@@ -32269,6 +32322,7 @@
 ||asp.unitedconsumers.com^
 ||aspa8.ozmall.co.jp^
 ||aspect-analytics.com^
+||aspect-upush.umeng.com^
 ||aspectcornerrustic.bond^
 ||aspectvalet.com^
 ||aspenzenith.com^
@@ -33095,6 +33149,7 @@
 ||aucma-solar.com^
 ||aucqdk.autodoc.es^
 ||auction-release.mlpapi.com^
+||auction.unityads.unity3d.com^
 ||auctionads.com^
 ||auctionads.net^
 ||auctiondirectory.org^
@@ -33132,6 +33187,7 @@
 ||audicontadores.com^
 ||audid-api-sg.taobao.com^
 ||audid-api.taobao.com^
+||audid.umeng.com^
 ||audience-mostread.r7.com^
 ||audience-pccw.viu.com^
 ||audience-sites.din.developpement-durable.gouv.fr^
@@ -36088,6 +36144,7 @@
 ||bdapi-in-ads.realmemobile.com^
 ||bdapi-in.ads.heytapmobi.com^
 ||bdapi.ads.heytapmobi.com^
+||bdapi.ads.oppomobile.com^
 ||bdaqs.soma.com^
 ||bdasd.chdbook.cn^
 ||bdasd.wmxa.cn^
@@ -36162,6 +36219,7 @@
 ||bdlifeline.com^
 ||bdlm.120askimages.com^
 ||bdlmggcs1.familydoctor.com.cn^
+||bdlog.tanx.com^
 ||bdm-betcasino.fr^
 ||bdm.911cha.com^
 ||bdm.ye-su.cn^
@@ -36435,6 +36493,7 @@
 ||beacons.com.br^
 ||beacons.digital.disneyadvertising.com.edgekey.net^
 ||beacons.elementaltv.io^
+||beacons.gvt2.com^
 ||beacons.helium.com^
 ||beacons.ionic.tv^
 ||beacons.mediamelon.com^
@@ -40278,6 +40337,7 @@
 ||boothmythevergreen.com^
 ||bootingunpickedusable.com^
 ||bootpreload.uve.weibo.com^
+||bootrealtime.uve.weibo.com^
 ||bootrestorer.com^
 ||bootsstation-reiherhals.de^
 ||bootstraplugin.com^
@@ -40964,6 +41024,7 @@
 ||brandtrack.stheintimates.com.br^
 ||brandturbo.vip^
 ||brandveiligheidsexperts.nl^
+||brandvideo.biz.weibo.com^
 ||brandy.bonniernewslifestyle.se^
 ||brandybison.com^
 ||brankivo.shop^
@@ -43090,6 +43151,7 @@
 ||c.bazu.cc^
 ||c.bccyyc.com^
 ||c.be.msn.com^
+||c.bidtoolads.com^
 ||c.bigcomics.bid^
 ||c.bigmir.net^
 ||c.bing.com^
@@ -43126,12 +43188,14 @@
 ||c.erthkottbutik.se^
 ||c.es.msn.com^
 ||c.etoolads.cn^
+||c.evidon.com^
 ||c.f1zd.com^
 ||c.fi.msn.com^
 ||c.fingerprint.com^
 ||c.fr.msn.com^
 ||c.future888.net^
 ||c.gazetevatan.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.globalphytoplankton.com^
 ||c.gmtrack.com^
@@ -43371,6 +43435,7 @@
 ||c1qm3mg41.com^
 ||c1u.hir4povo2ez1miczl3plnrbef.cyou^
 ||c2.58toto.net^
+||c2.gdt.qq.com^
 ||c2.hostcon.st^
 ||c2.l.qq.com^
 ||c2.statcounter.com^
@@ -43388,6 +43453,7 @@
 ||c2shb.pubgw.yahoo.com^
 ||c2vodqlmy.com^
 ||c2y82fkyv.com^
+||c3.gdt.qq.com^
 ||c3.wildwolf.name^
 ||c317acaa11.28dafd89fb.com^
 ||c319tpiw462o.segops.madisonspecs.com^
@@ -44130,6 +44196,7 @@
 ||canttouchme.professionalpodotherapie.nl^
 ||canuckmethod.com^
 ||canulatusker.qpon^
+||canvas-cdn.gdt.qq.com^
 ||canvas.gadgetscanvas.com^
 ||canvas.motionartspace.com^
 ||canvasandsocks.com^
@@ -45947,6 +46014,7 @@
 ||ccrtvi.com^
 ||ccs.calicosy.com^
 ||ccs.north-kazakhstan.su^
+||ccs.umeng.com^
 ||ccscserver.com^
 ||ccshew.lazarediamond.jp^
 ||ccshymxkbepsl.online^
@@ -46104,6 +46172,7 @@
 ||cdn-eu.voida.pl^
 ||cdn-exchange.toastoven.net^
 ||cdn-exp-sg-recommend.pt.xiaomi.com^
+||cdn-f.adsmoloco.com^
 ||cdn-fc.com^
 ||cdn-fileserver.com^
 ||cdn-fs.ts.mtvnservices.com^
@@ -46188,6 +46257,7 @@
 ||cdn.afwpc.com^
 ||cdn.agdigital.gr^
 ||cdn.aiclicash.com^
+||cdn.aiclk.com^
 ||cdn.ajo77.com^
 ||cdn.almamedia.tech^
 ||cdn.anyshare.icu^
@@ -47704,6 +47774,7 @@
 ||chefeladlevi.com^
 ||chefs-kitchen.co.uk^
 ||cheftoondiligord.site^
+||cheka.biz.weibo.com^
 ||chelaepentrit.click^
 ||chell.kengineering84.com^
 ||chelsea.clicks.hqo.co^
@@ -48473,6 +48544,7 @@
 ||ck-cdn.com^
 ||ck-ie.com^
 ||ck.ads.heytapmobi.com^
+||ck.ads.oppomobile.com^
 ||ck.am-qualitaetsmatratzen.ch^
 ||ck.am-qualitaetsmatratzen.de^
 ||ck.am-qualitatsmatratzen.nl^
@@ -49038,6 +49110,7 @@
 ||click.gamersky.com^
 ||click.ganji.com^
 ||click.glamsquad.com^
+||click.googleanalytics.com^
 ||click.gospect.com^
 ||click.hd.sohu.com.cn^
 ||click.hd.sohu.com^
@@ -49053,6 +49126,7 @@
 ||click.kidslivesafe.com^
 ||click.lenovo.com^
 ||click.lergao.com^
+||click.liftoff.io^
 ||click.linkadx.com^
 ||click.lmbcustomersupport.com^
 ||click.localnews.click^
@@ -49411,6 +49485,7 @@
 ||client-telemetry.tutu.ru^
 ||client-telemetry.us-east-1.amazonaws.com^
 ||client-tracking.omiapp.me^
+||client-upload.cn-shanghai.log.aliyuncs.com^
 ||client.botchk.net^
 ||client.c6gj-static.net^
 ||client.hola.org^
@@ -50302,11 +50377,15 @@
 ||cmzjfuaxzrpir.space^
 ||cmzno.fabtab.com^
 ||cn-ad-lgsmartad-com.aws-prd.net^
+||cn-api-sec.anythinktech.com^
+||cn-api.anythinktech.com^
 ||cn-beijing-c.dualstack.log.usd.alibabadns.com^
+||cn-da.anythinktech.com^
 ||cn-go.experian.com^
 ||cn-hangzhou-c.dualstack.log.usd.alibabadns.com^
 ||cn-hangzhou.dualstack.log.usd.alibabadns.com^
 ||cn-qingdao.dualstack.log.usd.alibabadns.com^
+||cn-tk.anythinktech.com^
 ||cn.adpinfo.com^
 ||cn.bidushe.com^
 ||cn.hotclips.click^
@@ -50412,6 +50491,8 @@
 ||cnlbcn.allforfood.com^
 ||cnlbxi.zoopla.co.uk^
 ||cnlink8.com^
+||cnlogs.umeng.com^
+||cnlogs.umengcloud.com^
 ||cnlr.thepornstar.com^
 ||cnm.xlcktv.com^
 ||cnmdx.legendairymilk.com^
@@ -52526,12 +52607,14 @@
 ||config.emb-api.com^
 ||config.exceptionless.io^
 ||config.inbold.com^
+||config.inmobi.com^
 ||config.parsely.com^
 ||config.prevtech.com.br^
 ||config.push.sogou.com^
 ||config.tattilashes.com^
 ||config.toto.zipoapps.com^
 ||config.uca.cloud.unity3d.com^
+||config.unityads.unity3d.com^
 ||config.venuesearchlondon.com^
 ||config1.cmpassport.com^
 ||config2.cmpassport.com^
@@ -54733,6 +54816,7 @@
 ||cpazilla.ru^
 ||cpbain.activatedyou.com^
 ||cpbwzu.currentbody.fr^
+||cpc-service-square.aiclk.com^
 ||cpc.88rpg.net^
 ||cpc.9v.cn^
 ||cpc.cc^
@@ -54862,6 +54946,7 @@
 ||cprgh.nuudcare.fr^
 ||cpro.baidu.cn^
 ||cpro.baidu.com^
+||cpro.baidustatic.com^
 ||cpro.bdrmb.cn^
 ||cpro.fangtoo.com^
 ||cpro.tieba.baidu.com^
@@ -57564,6 +57649,8 @@
 ||d.angiebru.com^
 ||d.annequaars.com^
 ||d.answerfirst.com^
+||d.applovin.com^
+||d.applvn.com^
 ||d.appybee.nl^
 ||d.arcadearena.co.uk^
 ||d.aretrotale.com^
@@ -59586,6 +59673,7 @@
 ||da-stats.sladewatkins.net^
 ||da.965.de^
 ||da.aleya-aesthetics.de^
+||da.anythinktech.com^
 ||da.avp-solar.de^
 ||da.bodenhaus.de^
 ||da.brautoutlet-meinersen.de^
@@ -59618,6 +59706,7 @@
 ||da.rus-atlas.ru^
 ||da.sat-gruppe.com^
 ||da.schwabenholz.net^
+||da.statisticslinks.com^
 ||da.style-speyer.de^
 ||da.thedigitz.com^
 ||da.ulco.de^
@@ -62124,6 +62213,7 @@
 ||data.adobevlab.com^
 ||data.adorncroft.com^
 ||data.ads.heytapmobi.com^
+||data.ads.oppomobile.com^
 ||data.advania.se^
 ||data.adventure-shop.at^
 ||data.adventure-shop.us^
@@ -64188,6 +64278,9 @@
 ||data.mirror-balls.co.uk^
 ||data.missatges.3cat.cat^
 ||data.mission-mittelstand.de^
+||data.mistat.india.xiaomi.com^
+||data.mistat.rus.xiaomi.com^
+||data.mistat.xiaomi.com^
 ||data.mitra-9.com^
 ||data.miw.co.id^
 ||data.mkt.aia.com.hk^
@@ -65945,6 +66038,7 @@
 ||dc.repsol.com^
 ||dc.repsol.es^
 ||dc.schibsted.io^
+||dc.sigmob.cn^
 ||dc.stenaline.co.uk^
 ||dc.stenaline.com^
 ||dc.stenaline.cz^
@@ -66346,6 +66440,7 @@
 ||de-nis-ner-mi-5.info^
 ||de-noroki.com^
 ||de-rdx2-lgtvsdp-com.aws-prd.net^
+||de.ad.gameley.com^
 ||de.as.cp61.ott.cibntv.net^
 ||de.as.pptv.com^
 ||de.bca-news.com^
@@ -66364,6 +66459,7 @@
 ||de.sgtm.viking.de^
 ||de.sharpmarketing.eu^
 ||de.soquair.com^
+||de.tynt.com^
 ||de.verintsystemsinc.com^
 ||de17a.com^
 ||de2bdad928.com^
@@ -67952,6 +68048,7 @@
 ||diagmon-serviceapi.samsungdm.com^
 ||diagnose.igstatic.com^
 ||diagnosedecorationvideotape.com^
+||diagnosis.ad.xiaomi.com^
 ||diagnosisintriguingorganizer.com^
 ||diagnosisscript.com^
 ||diagnostics.huedatastore.com^
@@ -71918,6 +72015,7 @@
 ||dtzru.colorescience.com^
 ||dtzvavrnbzemd.space^
 ||dtzwxa.com^
+||du-app.cn-hangzhou.log.aliyuncs.com^
 ||du.biqukan.com^
 ||du.dinudlejning.dk^
 ||du.jd.com^
@@ -73009,6 +73107,7 @@
 ||e.acaog.com^
 ||e.acaox.com^
 ||e.acaoz.com^
+||e.ad.xiaomi.com^
 ||e.adcubes.com^
 ||e.adriaprest.it^
 ||e.adsdsu.cn^
@@ -78205,6 +78304,10 @@
 ||errandsracket.com^
 ||errdoc.gabia.net^
 ||errlak.aromame.co.kr^
+||errlog.umeng.com^
+||errlogos.umeng.com^
+||errnewlog.umeng.com^
+||errnewlogos.umeng.com^
 ||error-analytics-production.shopifysvc.com^
 ||error-analytics-sessions-production.shopifysvc.com^
 ||error-code.jftechws.com^
@@ -78574,6 +78677,7 @@
 ||eszlp.facia.ai^
 ||esznfqrpeivdr.website^
 ||et-code.ru^
+||et-eus.w.inmobi.com^
 ||et-gv.fr^
 ||et-mycostcorewards.info^
 ||et.adsdomaintracking.com^
@@ -79401,6 +79505,7 @@
 ||event.toggle.qq.com^
 ||event.tosspayments.com^
 ||event.tradedealer.ru^
+||event.tradplusad.com^
 ||event.trimmer-agent.jp^
 ||event.trk-bistiona.com^
 ||event.trk-keingent.com^
@@ -80113,6 +80218,7 @@
 ||ex-romsp-unifyconfig.vivoglobal.com^
 ||ex-torrenty.org^
 ||ex-torrentycom.5v.pl^
+||ex.m.jd.com^
 ||ex.mobmore.com^
 ||ex.pudaierbangladesh.com^
 ||ex.tanx.com^
@@ -86439,6 +86545,7 @@
 ||frontend-analytics.platform.senior.com.br^
 ||frontend-event-api.hostinger.com^
 ||frontend-logger.flippback.com^
+||frontend-perf-service.e.kuaishou.com^
 ||frontend-pr-9981.pr.analytics-stage.gcp0.bwcom.net^
 ||frontend-tracking-infra-service.services.dmtech.com^
 ||frontier-us-ttp2.capcutw.us^
@@ -87587,6 +87694,7 @@
 ||g.channelgraph.io^
 ||g.chicagoconcretestudio.com^
 ||g.click.taobao.com^
+||g.cn.miaozhen.com^
 ||g.corp.163.com^
 ||g.cosmea-pflege.de^
 ||g.cykelcentermidtjylland.dk^
@@ -87599,6 +87707,7 @@
 ||g.distillabs.ai^
 ||g.dnhmediagroup.com^
 ||g.donateacar2charity.com^
+||g.dtv.cn.miaozhen.com^
 ||g.ekatox.com^
 ||g.essanelle-friseur.de^
 ||g.eventrill.com^
@@ -87606,6 +87715,7 @@
 ||g.extensohair.com^
 ||g.f11w.com^
 ||g.f5gh.com^
+||g.fancyapi.com^
 ||g.fokusfrauengesundheit.ch^
 ||g.fokusfrauengesundheit.de^
 ||g.forgedinthebackcountry.com^
@@ -90902,6 +91012,7 @@
 ||globaladmedia.net^
 ||globaladsales.com^
 ||globaladv.net^
+||globalapi.ad.xiaomi.com^
 ||globalbank.us^
 ||globalbanking.wolterskluwer.com^
 ||globalbrandsmagazine.com^
@@ -92701,6 +92812,8 @@
 ||googleadapis.l.google.com^
 ||googleads-cn.com^
 ||googleads.com^
+||googleads.g.doubleclick-cn.net^
+||googleads.g.doubleclick.net^
 ||googleads.github.io^
 ||googleads.googleapis.com^
 ||googleadservices-cn.com^
@@ -93550,6 +93663,7 @@
 ||gromoboyara.link^
 ||gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com^
 ||gromore.pangolin-sdk-toutiao.com.bytedns1.com^
+||gromore.pangolin-sdk-toutiao.com^
 ||grookilteepsou.net^
 ||groomqueried.cfd^
 ||groove.eezyball.com^
@@ -100259,6 +100373,8 @@
 ||gw.vixenplus.com^
 ||gw.wifey.com^
 ||gw100-10.com^
+||gw5.push.mcp.weibo.cn^
+||gw6.push.mcp.weibo.cn^
 ||gw7jpuouik.com^
 ||gwalaissexruj.site^
 ||gwallet.com^
@@ -100652,6 +100768,7 @@
 ||h.soulmatecoaching.de^
 ||h.sst.hamburggaming.com^
 ||h.stays.dk^
+||h.trace.qq.com^
 ||h.txt2017.com^
 ||h.wpjly.cn^
 ||h.wr2t6b.cn^
@@ -100698,6 +100815,7 @@
 ||h4xwsi.qpon^
 ||h4z2ko7lb.com^
 ||h5-csr12.net.abomix.de^
+||h5.analytics.126.net^
 ||h5.hpplay.com.cn^
 ||h5.jiumaster.com^
 ||h5.pk1179.com^
@@ -105879,7 +105997,9 @@
 ||i.justblinds.com^
 ||i.jyhwt.cn^
 ||i.keezip.com^
+||i.l-new.inmobicdn.net^
 ||i.l.cnn.net^
+||i.l.inmobicdn.net^
 ||i.lf360.co^
 ||i.live.xyz^
 ||i.livexyz.com^
@@ -106032,9 +106152,11 @@
 ||iad.anm.co.uk^
 ||iad.apple.com^
 ||iad.e.360.cn^
+||iad.g.163.com^
 ||iad.prod.telemetry.taskei.amazon.dev^
 ||iadbsntna.com^
 ||iadcontent.apple.com^
+||iadctest.qwapi.com^
 ||iadmat.nosdn.127.net^
 ||iadmatapk.nosdn.127.net^
 ||iadmatvideo.nosdn.127.net^
@@ -107080,6 +107202,7 @@
 ||ihzmxf.runo.co.kr^
 ||ihznuab.shop^
 ||ihzrc.palmerharding.com^
+||ii.gdt.qq.com^
 ||ii1.chajiaotong.com^
 ||ii4d.com^
 ||ii4mju7bta.com^
@@ -108039,6 +108162,7 @@
 ||images.online.mt.com^
 ||images.ops.mailbpost.be^
 ||images.oracle.netsuite.com^
+||images.outbrainimg.com^
 ||images.outreach.pepco.com^
 ||images.outreach.pewtrusts.org^
 ||images.p.smflc.jp^
@@ -108697,8 +108821,10 @@
 ||impress.vcita.com^
 ||impressexaltsculptor.com^
 ||impression-asia.chinaliftoff.io^
+||impression-asia.liftoff.io^
 ||impression-sync.xyz^
 ||impression-tracker-service-5eimuebuhq-lz.a.run.app^
+||impression.appsflyer.com^
 ||impression.link^
 ||impressiondarn.com^
 ||impressiondesk.com^
@@ -110479,6 +110605,7 @@
 ||inistrack.net^
 ||init.phpwind.com^
 ||init.phpwind.net^
+||init.supersonicads.com^
 ||initdvgmzzrli.space^
 ||initializeconsole.com^
 ||initiallybrigadebookstore.com^
@@ -111644,6 +111771,7 @@
 ||ios-pclog.i4.cn^
 ||ios.asktagapp.com^
 ||ios.bugly.prod01.amer.cros.wr.pvp.net^
+||ios.bugly.qq.com^
 ||ios.bugly.tencent.com^
 ||ios.qnios.cn^
 ||ios.sentry.teamviewer.com^
@@ -115224,6 +115352,7 @@
 ||jp-col-ext.nelo.navercorp.com^
 ||jp-datareceiver.aki-game.net^
 ||jp-go.experian.com^
+||jp.ad.gameley.com^
 ||jp.as.pptv.com^
 ||jp.cm^
 ||jp.junglepowders.com^
@@ -116825,6 +116954,7 @@
 ||kaden.netoff.co.jp^
 ||kadime.cc^
 ||kadlec.psjhealth.org^
+||kadmimage.biz.weibo.com^
 ||kadmkyie.com^
 ||kadrawheerga.com^
 ||kadta.hecostix.com^
@@ -118605,6 +118735,7 @@
 ||klima224.eu.cc^
 ||klimaanlageportal.de^
 ||klimpost24pl.eu.cc^
+||klink.volceapplog.com^
 ||klinklan.us^
 ||klinkseattle.org^
 ||klipa24pl.eu.cc^
@@ -120603,6 +120734,7 @@
 ||l520.ltd^
 ||l5id.com^
 ||l5pv793tm.com^
+||l6.fancyapi.com^
 ||l6.y6zo8ygj7jebbt.cyou^
 ||l6906qxga.com^
 ||l6b4wi1rnpv3twymtjp85.cfd^
@@ -122430,8 +122562,10 @@
 ||lf-static.tiktokpangle-cdn-us.com^
 ||lf.lelefeminine.com^
 ||lf2cgxz0b.com^
+||lf3-ad-union-sdk.pglstatp-toutiao.com^
 ||lf3-ad.searchpstatp.com^
 ||lf5.lefestif.ca^
+||lf6-ad-union-sdk.pglstatp-toutiao.com^
 ||lfahl.balsamhill.com^
 ||lfapbe.quiksilver.co.jp^
 ||lfavcwgydohba.store^
@@ -122489,6 +122623,7 @@
 ||lfstmedia.com^
 ||lftce.clearstem.com^
 ||lftw3i7d5.com^
+||lftxali.fancyapi.com^
 ||lftza.simplyseattle.com^
 ||lfubbdffpyflb.space^
 ||lfurqrysfmsbv.site^
@@ -122592,6 +122727,7 @@
 ||lh-broker.com^
 ||lh031i88q.com^
 ||lh1tcfokni.com^
+||lh3.googleadsserving.cn^
 ||lh6s24tadl.com^
 ||lhabntmwarric.online^
 ||lhacuwpfjscds.online^
@@ -132423,9 +132559,11 @@
 ||log-api.huxiu.com^
 ||log-api.mintkeyboard.com^
 ||log-api.pangolin-sdk-toutiao-b.com.bytedns1.com^
+||log-api.pangolin-sdk-toutiao-b.com^
 ||log-api.pangolin-sdk-toutiao.com.bytedns1.com^
 ||log-api.pangolin-sdk-toutiao.com.queniuyk.com^
 ||log-api.pangolin-sdk-toutiao.com.w.cdngslb.com^
+||log-api.pangolin-sdk-toutiao.com^
 ||log-api.sooplive.com^
 ||log-auth.flysleep.cn^
 ||log-auth.zztfly.com^
@@ -132526,6 +132664,7 @@
 ||log-v2-boot.capcutapi.com^
 ||log-va.bytegsdk.com^
 ||log-va.tiktokv.com^
+||log-verify.dutils.com^
 ||log-verify.hiaiabc.com^
 ||log-video.baotintuc.vn^
 ||log-vietnamdaily.zadn.vn^
@@ -132562,6 +132701,7 @@
 ||log.abrechnungsfuchs.de^
 ||log.acor.at^
 ||log.actdz.com^
+||log.ad.xiaomi.com^
 ||log.adgone.org^
 ||log.adplex.co.kr^
 ||log.ads-m.net^
@@ -132953,6 +133093,7 @@
 ||log.playusdev.com^
 ||log.pngindir.com^
 ||log.polarisoffice.com^
+||log.popin.cc^
 ||log.popupglobal.ai^
 ||log.post.borger.dk^
 ||log.prezi.com^
@@ -133556,6 +133697,7 @@
 ||logr-ingest.com^
 ||lograntazgo.net^
 ||logrcv.adseyeservice.com^
+||logrcv.aiclk.com^
 ||logrcv.yunxish.com^
 ||logreport-global-dual.coolacloud.com^
 ||logreport-global-dual.coolbcloud.com^
@@ -135901,6 +136043,7 @@
 ||m.achuc.com^
 ||m.aclk.jp^
 ||m.acmgloballab.com^
+||m.ad.zhangyue.com^
 ||m.adaog.com^
 ||m.adbridge.de^
 ||m.adhdonline.com^
@@ -136572,6 +136715,7 @@
 ||m.sfp61.cn^
 ||m.sfscooter.cn^
 ||m.sgltc.cn^
+||m.shenshiads.com^
 ||m.shenyunkeji.com^
 ||m.shilian168.cn^
 ||m.shop.bijbelgenootschap.nl^
@@ -146191,6 +146335,7 @@
 ||metrics.dandh.ca^
 ||metrics.dandh.com^
 ||metrics.darty.com^
+||metrics.data.hicloud.com^
 ||metrics.databasus.com^
 ||metrics.datacenterworld.com^
 ||metrics.datapipe.com^
@@ -149261,6 +149406,7 @@
 ||metrics1.thankyou.com^
 ||metrics2.barclaysus.com^
 ||metrics2.bybanking.com^
+||metrics2.data.hicloud.com^
 ||metrics2.houselogic.com^
 ||metrics2.izzi1m3i.bybanking.com^
 ||metrics2.mayadelorez.com^
@@ -149662,6 +149808,7 @@
 ||mhyypxfssdbzo.website^
 ||mhzscs.inthecompanyofdogs.com^
 ||mi-de-ner-nis3.info^
+||mi.gdt.qq.com^
 ||mi.grubhub.com^
 ||mi.miliboo.be^
 ||mi.miliboo.ch^
@@ -151750,6 +151897,7 @@
 ||monitor.rottne.com^
 ||monitor.tapper.ai^
 ||monitor.teko.vn^
+||monitor.uu.qq.com^
 ||monitoragc.xyz^
 ||monitorfx.pl^
 ||monitoring-sdk.experimentation.intuit.com^
@@ -151982,6 +152130,7 @@
 ||morenews4.net^
 ||morenoa.shop^
 ||morenorubio.com^
+||mores.toponad.com^
 ||moresearch.biz^
 ||moreshare.com^
 ||morestamping.com^
@@ -152293,6 +152442,7 @@
 ||mpb2.iteye.com^
 ||mpbpi.munfashion.com^
 ||mpc.nicequest.com^
+||mpcfg.fancydsp.com^
 ||mpcmierkjgpis.online^
 ||mpcsbtbipqzfa.space^
 ||mpctech.com^
@@ -152627,6 +152777,8 @@
 ||ms-trackingapi.phenompeople.com^
 ||ms.actingidekex.cn^
 ||ms.apg.nl^
+||ms.applovin.com^
+||ms.applvn.com^
 ||ms.awqsaged.cn^
 ||ms.bdimg.com^
 ||ms.cmcm.com^
@@ -152649,6 +152801,8 @@
 ||ms10be.be^
 ||ms11.net^
 ||ms3e-matomo.osc-fr1.scalingo.io^
+||ms4.applovin.com^
+||ms4.applvn.com^
 ||msacsjzzitwgt.space^
 ||msaczvwcjetyq.online^
 ||msads.net^
@@ -152689,6 +152843,7 @@
 ||msdk.shopee.sg^
 ||msdk.shopee.tw^
 ||msdk.shopee.vn^
+||msdk.voiceads.cn^
 ||msdoj.com^
 ||msdvu.barefootdreams.com^
 ||msecn.net^
@@ -161601,6 +161756,7 @@
 ||omgheasnyvnob.site^
 ||omgid.qq.com^
 ||omgmta*.*^
+||omgmta.play.aiseet.atianqi.com^
 ||omgmta1.qq.com^
 ||omgpm.com^
 ||omgt3.com^
@@ -162564,6 +162720,7 @@
 ||open-api.spot.im^
 ||open-claw.org^
 ||open-collectors.sumologic.com^
+||open-set-api.shenshiads.com^
 ||open-test.wynk.in^
 ||open-uc.cn^
 ||open-up.it^
@@ -162574,6 +162731,8 @@
 ||open.clerkie.io^
 ||open.ditch.cash^
 ||open.drivescore.com^
+||open.e.kuaishou.cn^
+||open.e.kuaishou.com^
 ||open.flow.com.mm^
 ||open.fotition.com^
 ||open.freeplayapp.com^
@@ -162604,6 +162763,7 @@
 ||openad.net^
 ||openad.network^
 ||openad.travelnow.com^
+||openadapi.fancydsp.com^
 ||openads.ai^
 ||openads.aira.cz^
 ||openads.es^
@@ -163588,6 +163748,7 @@
 ||osrrltw.cn^
 ||osrsnwutvwstg.site^
 ||oss-asq-static.11222.cn^
+||oss.cdn.aiclk.com^
 ||oss.weread.qq.com^
 ||ossarrecli.store^
 ||ossfile001.com^
@@ -163786,6 +163947,7 @@
 ||otfur.craneandcanopy.com^
 ||otgam.zox.co^
 ||otglrpaceef.com^
+||oth.eve.mdt.qq.com^
 ||oth.str.mdt.qq.com^
 ||othanasis.openapp.link^
 ||othbmudutr.in^
@@ -164859,8 +165021,10 @@
 ||p0y.cn^
 ||p0yixb3wfv.com^
 ||p1-ad.adukwai.com^
+||p1-be-pack-sign.pglstatp-toutiao.com^
 ||p1-feedback.byteimg.com^
 ||p1-jx.adukwai.com^
+||p1-lm.adkwai.com^
 ||p1-play.edge4k.com^
 ||p1-play.kgslb.com^
 ||p1.360soucha.com^
@@ -164883,7 +165047,9 @@
 ||p1mene.cfd^
 ||p1oo54kz6d.com^
 ||p2-ad.adukwai.com^
+||p2-be-pack-sign.pglstatp-toutiao.com^
 ||p2-jx.adukwai.com^
+||p2-lm.adkwai.com^
 ||p2-lm.adukwai.com^
 ||p2-play.edge4k.com^
 ||p2.danskebank.co.uk^
@@ -164932,6 +165098,8 @@
 ||p3-ad-sign.byteimg.com.w.kunluncan.com^
 ||p3-ad-sign.byteimg.com^
 ||p3-ad.adukwai.com^
+||p3-be-pack-sign.pglstatp-toutiao.com^
+||p3-lm.adkwai.com^
 ||p3-tt.byteimg.com^
 ||p3.l.qq.com^
 ||p3.zbjimg.com^
@@ -164947,6 +165115,7 @@
 ||p3p.yahoo.com^
 ||p3tq.pandasuite.io^
 ||p4-ad.adukwai.com^
+||p4-be-pack-sign.pglstatp-toutiao.com^
 ||p43c4oysmb.com^
 ||p4d1k8r.pics^
 ||p4dc8ve6i.com^
@@ -164957,6 +165126,7 @@
 ||p4psearch.china.alibaba.com^
 ||p4r24.eu^
 ||p5-ad.adukwai.com^
+||p5-be-pack-sign.pglstatp-toutiao.com^
 ||p543.inquirer.com^
 ||p555.cc^
 ||p55abnw2pnsz0bo.icu^
@@ -164970,8 +165140,10 @@
 ||p5si0mu8u7.com^
 ||p5y45sk1v3.com^
 ||p6-ad-sign.byteimg.com^
+||p6-be-pack-sign.pglstatp-toutiao.com^
 ||p644.thereporter.com^
 ||p66-ad.adkwai.com.v1.kwaiselfcdn.com^
+||p66-ad.adkwai.com^
 ||p66jed4iv.com^
 ||p6c8ggg8lu8r8o7ynijbp.cfd^
 ||p6kw8oizo.com^
@@ -165189,6 +165361,8 @@
 ||pagead.google.com^
 ||pagead.l.google.com^
 ||pagead.topobiavi.com^
+||pagead2.googleadservices.com^
+||pagead2.googlesyndication.com^
 ||pageantlethal.com^
 ||pagechoice.com^
 ||pagechoice.net^
@@ -167930,6 +168104,7 @@
 ||pgdragon.org^
 ||pgdskofjaloka.si^
 ||pgdt.gtimg.cn^
+||pgdt.ugdtimg.com^
 ||pgduet.nnnthree.com^
 ||pgdvv.cupids.com^
 ||pgedqw.bolf.ro^
@@ -169678,6 +169853,7 @@
 ||pixiu.shangshufang.ksosoft.com^
 ||pixmg.com^
 ||pixoctopus.pixnet.net^
+||pixon.ads-pixiv.net^
 ||pixrealm.com^
 ||pixserve.store^
 ||pixsrvcs.com^
@@ -169851,6 +170027,7 @@
 ||pknorlen-shop.pages.dev^
 ||pko-konto.com^
 ||pkobpsas.eu^
+||pkoplink.com^
 ||pkoqeg.com^
 ||pkpmhr2gw.com^
 ||pkqeg5z3xffs.info^
@@ -170832,6 +171009,7 @@
 ||plbovimi.lovable.app^
 ||plbpzwoxisdwb.website^
 ||plbqsafhuanug.com^
+||plbslog.umeng.com^
 ||plbusiness.samsung.com^
 ||plc7owleb.tbllrej.com^
 ||plccnq.curadellascarpa.it^
@@ -172867,6 +173045,8 @@
 ||preitem.wshareit.com^
 ||prelandappslab.com^
 ||prelieviskumapo1ntseth.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||preload.xiaomi.com^
 ||preludeadv.it^
 ||prelvia.com^
@@ -173569,6 +173749,7 @@
 ||prod-ingress-telemetry-4c22fc0d5ec1dd2e.elb.us-east-1.amazonaws.com^
 ||prod-iwork-events.v.aaplimg.com^
 ||prod-knoxlog.secb2b.com^
+||prod-mediate-events.applovin.com^
 ||prod-metrics.fallback.familyisland.games^
 ||prod-metrics.familyisland.games^
 ||prod-metrics.familyislandgame.net^
@@ -174717,6 +174898,7 @@
 ||public.app.autohome.com.cn^
 ||public.demo.securecloudsandbox.com^
 ||public.fam-8.com^
+||public.gdtimg.com^
 ||public.gensparkspace.com^
 ||public.porn.fr^
 ||public.profitwell.com^
@@ -175915,6 +176097,7 @@
 ||q.azcentral.com^
 ||q.baminw.com.cn^
 ||q.f05.xyz^
+||q.i.gdt.qq.com^
 ||q.ihgmc.cn^
 ||q.n3pk6l8xunyeqteqtr9voqkj.cyou^
 ||q.nasdaq.com^
@@ -176255,6 +176438,7 @@
 ||qcwhyhayjcxra.online^
 ||qcwimyirmvpj.com^
 ||qcwvmdi.com^
+||qcwx.medproad.com^
 ||qcxpoulxosxnf.site^
 ||qcyfngmkrhcmg.website^
 ||qcytinjky.in^
@@ -178404,6 +178588,7 @@
 ||qzqufrfhfuosm.online^
 ||qzreoh.squatwolf.com^
 ||qzruomjczpdzt.store^
+||qzs.gdtimg.com^
 ||qzs43ai3p.com^
 ||qzsggxxjeddwj.site^
 ||qzsnbe.lampara.es^
@@ -180967,6 +181152,7 @@
 ||report.qqweb.qq.com^
 ||report.reachit.network^
 ||report.senzia.cc^
+||report.shunchangzhixing.com^
 ||report.starshort.online^
 ||report.syzs.qq.com^
 ||report.tantanapp.com^
@@ -181062,6 +181248,7 @@
 ||res.femina.fr^
 ||res.franc-tireur.fr^
 ||res.gwifi.com.cn^
+||res.hubcloud.com.cn^
 ||res.hunantv.com^
 ||res.ipingke.com^
 ||res.ki.de^
@@ -181076,7 +181263,11 @@
 ||res.t18.fr^
 ||res.ymxiaopin.com^
 ||res1.76aca206c0e2134956dc03c144fe7ad2.com^
+||res1.applovin.com^
 ||res1.be8419a03743b2fe3fd005232a6beb00.com^
+||res1.hubcloud.com.cn^
+||res2.hubcloud.com.cn^
+||res3.hubcloud.com.cn^
 ||res7108542.pro^
 ||resacaduende.com^
 ||rescansnaw.com^
@@ -181143,6 +181334,7 @@
 ||resolute-telemetry.trainsimworld.net^
 ||resolution.taxdefensenetwork.com^
 ||resolutionmeasures.com^
+||resolve.umeng.com^
 ||resolvepliantcannot.com^
 ||resolver-whatsapp.com^
 ||resolver.dingtalk.com^
@@ -181527,6 +181719,7 @@
 ||revid.centech.glulive.com^
 ||review-center-response-5ce0.bpnldlwbn.workers.dev^
 ||review-matrix.site^
+||review.gdtimg.com^
 ||review.openapp.link^
 ||review.teradata.com^
 ||review.thereviewguys.com.au^
@@ -182545,6 +182738,7 @@
 ||rlog-api.under9.co^
 ||rlog.9gag.com^
 ||rlog.baifentan.com^
+||rlog.popin.cc^
 ||rlog.video.qq.com^
 ||rlogs.youdao.com^
 ||rlogscbdafnjf.site^
@@ -183431,6 +183625,7 @@
 ||rpt-mntz-azure.vidaahub.com^
 ||rpt.anchorfree.net^
 ||rpt.final-score.com^
+||rpt.gdt.qq.com^
 ||rpt.kidsfootlocker.com^
 ||rptest.polkadotdata.com^
 ||rpts.org^
@@ -183733,6 +183928,8 @@
 ||rszpw.elixserpeptides.com^
 ||rszugg.apiste.co.jp^
 ||rt-pixel.com^
+||rt.applovin.com^
+||rt.applvn.com^
 ||rt.balletbeautiful.com^
 ||rt.bettertipsnow.com^
 ||rt.bunte.de^
@@ -184083,6 +184280,7 @@
 ||rtb.nuismak.com^
 ||rtb.prod.carbonatixaudio.com^
 ||rtb.recoilnetwork.com^
+||rtb.voiceads.cn^
 ||rtb.voltaxam.com^
 ||rtb123.com^
 ||rtb2-apac.applabs.live^
@@ -185360,6 +185558,7 @@
 ||s.altatecnologia.com.mx^
 ||s.altonaer-silberwerkstatt.de^
 ||s.am7srv.com^
+||s.amazon-adsystem.com^
 ||s.americanblinds.com^
 ||s.ameriprisestats.com^
 ||s.amisol.se^
@@ -186492,6 +186691,7 @@
 ||s861531437.sc.origins.en25.com^
 ||s8ey.com^
 ||s8powazkowska-modlinska.pl^
+||s8t.teads.tv^
 ||s8x1.com^
 ||s99i.org^
 ||s99s.net^
@@ -187301,6 +187501,7 @@
 ||samsonitepromost.shop^
 ||samsung-akcja.e-kei.pl^
 ||samsung-beacons.xumo.com^
+||samsung-com.112.2o7.net^
 ||samsung.apps.linkpc.net^
 ||samsungacr.com^
 ||samsungadhub.com^
@@ -188908,6 +189109,7 @@
 ||sdk-06.moengage.com^
 ||sdk-101.moengage.com^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-analytics-vpc-1a-lb.prado.co^
 ||sdk-analytics-web.cloud.itau.com.br^
 ||sdk-analytics.inlocomedia.com^
@@ -188930,18 +189132,24 @@
 ||sdk-os-static.hoyoverse.com^
 ||sdk-sentry.gravityfield.ai^
 ||sdk-track.66mobi.com^
+||sdk.1rtb.net^
+||sdk.ad.smaato.net^
 ||sdk.adhuanxiao.com^
 ||sdk.adsongo.com^
+||sdk.adx.adwangmai.com^
 ||sdk.api.bjshcw.com^
 ||sdk.api.oaid.wocloud.cn^
 ||sdk.api.qgraph.io^
 ||sdk.appadhoc.com.bsclink.cn^
 ||sdk.appbrain.com^
+||sdk.aqyad.com^
 ||sdk.asapp.com^
+||sdk.beizi.biz^
 ||sdk.birdeatsbug.com^
 ||sdk.cferw.com^
 ||sdk.collabollc.com^
 ||sdk.duihuashijie.com^
+||sdk.e.qq.com^
 ||sdk.fra-01.braze.eu.cdn.cloudflare.net^
 ||sdk.hansel.io^
 ||sdk.hzsanjiaomao.com^
@@ -188969,18 +189177,25 @@
 ||sdk.wesdk.co^
 ||sdk.yolanda.hk^
 ||sdk.zadn.vn^
+||sdk.zhangyuyidong.cn^
 ||sdk.zsdfm.com^
 ||sdk1.resu.io^
 ||sdk4push.com^
+||sdkaction.biz.weibo.com^
+||sdkapi.cloooud.com^
 ||sdkapi.kookong.com^
 ||sdkapicdn.applanga.com^
 ||sdkapiv2.bizport.cn^
 ||sdkapp.mobile.sina.cn^
 ||sdkapp.uve.weibo.com^
 ||sdkauth.hpplay.cn^
+||sdkclick.biz.weibo.com^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
+||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.eu.xiaomi.com^
 ||sdkconfig.india.xiaomi.com^
 ||sdkconfig.intl.xiaomi.com^
@@ -188993,16 +189208,21 @@
 ||sdkconnect121.st^
 ||sdkconnecter.com^
 ||sdkeu.ssp.taxssp.com^
+||sdkg.fancyapi.com^
 ||sdkgw.us1.twilio.com^
 ||sdkinit.taobao.com^
 ||sdkl.info^
 ||sdkloc1.com^
 ||sdklog.uu.cc^
+||sdklog.zhangyuyidong.cn^
+||sdkmonitor.biz.weibo.com^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
 ||sdkrec.tf.360.cn^
+||sdkreport.e.qq.com^
 ||sdksitter.m.sjzhushou.com^
 ||sdksp.video.qq.com^
+||sdktmp.hubcloud.com.cn^
 ||sdkty.tradeonlyplumbing.co.uk^
 ||sdkurbvcnpklv.online^
 ||sdkv2.imaginationunwired.com^
@@ -189031,6 +189251,7 @@
 ||sdome.underarmour.co.jp^
 ||sdomxqcaeuadm.site^
 ||sdoqnyfwqamhk.site^
+||sdownload.stargame.com^
 ||sdpaknwjwrsmj.site^
 ||sdpimt.lostgolfballs.com^
 ||sdplzkixuivrv.site^
@@ -189749,6 +189970,7 @@
 ||secureonlinepay.info^
 ||securepaths.com^
 ||secureprizmexsolution-com.pages.dev^
+||securepubads.g.doubleclick.net^
 ||securerootsad.com^
 ||securerr.com^
 ||securerunner.com^
@@ -189866,6 +190088,7 @@
 ||seedlingsaudacious.com^
 ||seedr.com^
 ||seedr.ru^
+||seeds-sina.xycdn.com^
 ||seedscissors.com^
 ||seedtag.com^
 ||seedv.juiceplus.com^
@@ -196638,10 +196861,12 @@
 ||sf16-static.i18n-pglstatp.com^
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com^
 ||sf3-fe-tos.pglstatp-toutiao.com.queniuuf.com^
+||sf3-fe-tos.pglstatp-toutiao.com^
 ||sf3-ttcdn-tos.pstatp.com^
 ||sf4567w2a56q.branch.salesfloor.net^
 ||sf5q8gbnve37.branch.salesfloor.net^
 ||sf5yzh4yqz.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||sfa.standardfusion.com^
 ||sfads.osdn.com^
 ||sfajfu.boulanger.com^
@@ -200616,6 +200841,7 @@
 ||sh.apigw.tencentcs.com^
 ||sh.b.inhaabit.com^
 ||sh.hsfzexsg.com^
+||sh.jd.com^
 ||sh.nanoflashlights.com.au^
 ||sh.shashaplus.com^
 ||sh.tboxgr.store^
@@ -201420,6 +201646,7 @@
 ||shosril.com^
 ||shot-date.com^
 ||shotgunchancecruel.com^
+||shouji.sogou.com^
 ||shouji360.org^
 ||shoujiawang.cn^
 ||shoukeikaku.jp^
@@ -208191,6 +208418,7 @@
 ||sms-vbs.branch.rocks^
 ||sms-za-darmo.pl^
 ||sms.3.se^
+||sms.ads.oppomobile.com^
 ||sms.ajo-demosystem4.adobedemosystem.com^
 ||sms.ajo3gdc.adobevlab.com^
 ||sms.ajopharmabeta.riteaid.com^
@@ -214885,6 +215113,7 @@
 ||ssai2-ads.api.leiniao.com^
 ||ssangyong.altosandes.com.pe^
 ||ssapi.agencyskin.com^
+||ssapi.anythinktech.com^
 ||ssapi.apanages-jardin.fr^
 ||ssapi.automuller.com.br^
 ||ssapi.cash-electrique.fr^
@@ -215831,6 +216060,7 @@
 ||ssp.betou.bet.br^
 ||ssp.chaohutechan.com^
 ||ssp.cibn.starschina.com^
+||ssp.cloooud.com^
 ||ssp.daxueshengqiandai.com^
 ||ssp.dmpdsp.com^
 ||ssp.emol.com^
@@ -227535,6 +227765,7 @@
 ||static.adlunar.com^
 ||static.adnexusmarketing.com^
 ||static.adora.network^
+||static.ads-twitter.com^
 ||static.ads.fanta-olimpiadi.com^
 ||static.ads.fantasanremo.com^
 ||static.ads.triptease.io.cdn.cloudflare.net^
@@ -227599,6 +227830,7 @@
 ||static.everythingnevada.com^
 ||static.extvlabs.com^
 ||static.fa-mag.com^
+||static.fancyapi.com^
 ||static.fast-bid.com^
 ||static.fd-api.com^
 ||static.felixads.com^
@@ -231888,6 +232120,7 @@
 ||success.benico.com^
 ||success.catman.global^
 ||success.coface.com^
+||success.ctobsnssdk.com^
 ||success.definitive-results.com^
 ||success.ebmcatalyst.com^
 ||success.ebmsoftware.com^
@@ -232325,6 +232558,7 @@
 ||suppliesabolish.com^
 ||suppliescount.com^
 ||supply.bi.serviceplan.com^
+||supply.inmobicdn.net^
 ||supply.upjers.com^
 ||supplyframe.com^
 ||supplyreward.com^
@@ -233992,6 +234226,7 @@
 ||t.apkpure.net^
 ||t.aplates.co.uk^
 ||t.app-coverage.com^
+||t.applovin.com^
 ||t.appstatesports.com^
 ||t.apurvashah.live^
 ||t.arcade.show^
@@ -234816,6 +235051,7 @@
 ||t.tarceva.com^
 ||t.targetuse.com^
 ||t.tarletonsports.com^
+||t.teads.tv^
 ||t.texaslonghorns.com^
 ||t.texasperformingarts.org^
 ||t.texassports.com^
@@ -234847,6 +235083,7 @@
 ||t.tommiesports.com^
 ||t.toramatcha.com^
 ||t.tpromisfurniture.com^
+||t.track.ad.xiaomi.com^
 ||t.trackingxnads.com^
 ||t.tracknexa.space^
 ||t.trackora.space^
@@ -234993,6 +235230,7 @@
 ||t1.rorystravelclub.co.uk^
 ||t1.rorytravelclub-news.co.uk^
 ||t1.stadiumgoods.com^
+||t1.teads.tv^
 ||t1.teeberg.com^
 ||t1.trex.media^
 ||t1.xuefen.com.cn^
@@ -235010,9 +235248,11 @@
 ||t1tgame.com^
 ||t1ufw6nz5f.com^
 ||t1w.pfqg753un1ekhnf.cyou^
+||t2.a.market.xiaomi.com^
 ||t2.aboutyou.de^
 ||t2.chatpayown.com^
 ||t2.click.subway.com^
+||t2.fancyapi.com^
 ||t2.hulu.com^
 ||t2.huluim.com^
 ||t2.t2b.click^
@@ -235030,6 +235270,7 @@
 ||t2lgo.com^
 ||t2q0gv7zjg.com^
 ||t2yaew3kt1.com^
+||t3.a.market.xiaomi.com^
 ||t3.cdnpure.com^
 ||t3.wubiinlee.com^
 ||t3.zcvh.net^
@@ -236186,6 +236427,7 @@
 ||tangoltd.com^
 ||tangostornal.click^
 ||tangozebra.com^
+||tangram.e.qq.com^
 ||tangyamount.com^
 ||tangycover.com^
 ||tanhablites.click^
@@ -237327,6 +237569,8 @@
 ||tds.vss-security.nl^
 ||tds1.vivabox.be^
 ||tdsafe.org^
+||tdsdk.cpatrk.net^
+||tdsdk.xdrig.com^
 ||tdsg.schulte.de^
 ||tdska.cfd^
 ||tdslinetraffic.com^
@@ -238196,6 +238440,7 @@
 ||telemetry.schwinnfitness.com^
 ||telemetry.scratch.mit.edu^
 ||telemetry.scum.gamepires.net^
+||telemetry.sdk.inmobi.com^
 ||telemetry.seagullscientific.com^
 ||telemetry.secure.roche.com^
 ||telemetry.seelen.io^
@@ -238501,6 +238746,7 @@
 ||tenadfpgwocuw.website^
 ||tenantrip.com^
 ||tenbazi.store^
+||tencent-dtv.m.cn.miaozhen.com^
 ||tencentads.com^
 ||tencentapigw.com^
 ||tencentmind.com^
@@ -238718,6 +238964,7 @@
 ||test-starify.appsonic.fr^
 ||test-studio.ru^
 ||test.activity.windows.com^
+||test.ad.xiaomi.com^
 ||test.asteride.co^
 ||test.atteeb.com^
 ||test.bevital.no^
@@ -238727,6 +238974,7 @@
 ||test.contact.alphabet.com^
 ||test.crown-bd.com^
 ||test.customers.instacartemail.com^
+||test.e.ad.xiaomi.com^
 ||test.e2eche2.test.ajo.adobe.com^
 ||test.eafit.edu.co^
 ||test.emails.discovery.com^
@@ -240543,6 +240791,7 @@
 ||tk.airfrance.us^
 ||tk.airfrance.vn^
 ||tk.alexandermcqueen.com^
+||tk.anythinktech.com^
 ||tk.apprentis-auteuil.org^
 ||tk.assurland.com^
 ||tk.assurlandpro.com^
@@ -240651,6 +240900,7 @@
 ||tk.santevet.es^
 ||tk.santevet.it^
 ||tk.speedway.fr^
+||tk.statisticslinks.com^
 ||tk.svsound.com^
 ||tk.teleshopping.fr^
 ||tk.thecaseadvisors.com^
@@ -240936,6 +241186,7 @@
 ||tm.sanibagno.it^
 ||tm.sfa.fr^
 ||tm.shipshape.dk^
+||tm.sigmob.cn^
 ||tm.slotmoebler.dk^
 ||tm.stats.home24.de^
 ||tm.stresslessdogs.com^
@@ -241328,12 +241579,15 @@
 ||tob-cms.bj.bcebos.com^
 ||tob-tracker.yximgs.com^
 ||tobaltoyon.com^
+||tobapplog.ctobsnssdk.com^
 ||tobias-leben.de^
 ||tobiasrethaber.com^
 ||tobidad.com^
 ||tobioshop.com^
 ||tobjobbnmi.icu^
+||toblog.ctobsnssdk.com^
 ||toblog.snssdk.com^
+||toblog.volceapplog.com^
 ||toboads.com^
 ||tobsnssdk.com^
 ||tobu-wedding.com^
@@ -242171,6 +242425,8 @@
 ||tpazitwbrpwwt.online^
 ||tpbankvn.workplace.com^
 ||tpbid.com^
+||tpc.googlesyndication-cn.com^
+||tpc.googlesyndication.com^
 ||tpc.hu^
 ||tpcontact.co.uk^
 ||tpcserve.com^
@@ -242459,6 +242715,7 @@
 ||tqzkpqefezztt.space^
 ||tqzofb.polus-mind.jp^
 ||tqzxl.shop^
+||tr-asia.adsmoloco.com^
 ||tr-boost.com^
 ||tr-bouncer.com^
 ||tr-business.vodafone.com^
@@ -243795,6 +244052,7 @@
 ||trace-v5.free-reels.com^
 ||trace.51jingying.com^
 ||trace.690.co^
+||trace.aqyad.com^
 ||trace.bluemonkey.jp^
 ||trace.bugsnag-fatals.shopbop.amazon.dev^
 ||trace.events^
@@ -243813,6 +244071,7 @@
 ||tracead.com^
 ||tracecontent.com^
 ||traceless.me^
+||tracelog-debug.aiclk.com^
 ||tracelog-debug.qquanquan.com^
 ||tracelog-debug.yunxish.com^
 ||tracelus.com^
@@ -245114,6 +245373,7 @@
 ||tracker.adsales.rakuten.co.jp^
 ||tracker.affiliate.iqbroker.com^
 ||tracker.affirm.com^
+||tracker.ai.xiaomi.com^
 ||tracker.alwaysdata.com^
 ||tracker.anandtech.com^
 ||tracker.antartidaarcondicionado.com.br^
@@ -249587,6 +249847,7 @@
 ||tst14netreal.com^
 ||tst16infra.com^
 ||tst39.net.mydays.de^
+||tstatic.66mobi.com^
 ||tste.startribune.com^
 ||tstmh.eatmezcla.com^
 ||tstncdlspmvbc.space^
@@ -250699,6 +250960,7 @@
 ||tysozomsepzvw.website^
 ||tyspolskavza.lovable.app^
 ||tytpdz.climamarket.it^
+||tytx.m.cn.miaozhen.com^
 ||tyuhwlerptkcl.website^
 ||tyumen.net.anwalt.de^
 ||tyvarionqelmarix.net^
@@ -252098,6 +252360,7 @@
 ||ulndk.shopyogastrong.com^
 ||ulockergg.top^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulog.gifshow.com^
 ||ulog.imap.baidu.com^
 ||ulog.ksapisrv.com^
@@ -252113,6 +252376,8 @@
 ||ulogjs.gifshow.com^
 ||ulogjs.ksapisrv.com^
 ||ulogko.gifshow.com^
+||ulogs.umeng.com^
+||ulogs.umengcloud.com^
 ||ulogs1.gifshow.com^
 ||ulogs1.ksapisrv.com^
 ||ulogs2.gifshow.com^
@@ -252690,6 +252955,7 @@
 ||umiakfibster.com^
 ||umiaob.kireibiz.jp^
 ||umid.orion.meizu.com^
+||umini.shujupie.com^
 ||umisrvofhmysc.site^
 ||umiwi.com^
 ||umjeuyvrejqbi.website^
@@ -253099,6 +253365,7 @@
 ||union.china.com.cn^
 ||union.dangdang.com^
 ||union.duizhuang.com^
+||union.eff.qq.com^
 ||union.ijinshan.com^
 ||union.macoms.la^
 ||union.mi.com^
@@ -253596,6 +253863,7 @@
 ||update.taptarget.io^
 ||update.tcsg.edu^
 ||update.wps.cn^
+||update0.aiclk.com^
 ||updateaccesssmokeplanet.net.mydays.de^
 ||updatecenter.qq.com^
 ||updated.com^
@@ -254353,6 +254621,7 @@
 ||uspsglobaldeliveryexpress.com^
 ||uspwjktbuhvsd.site^
 ||usqbvlkguegev.online^
+||usr-api.aiclk.com^
 ||usr.interactiveone.com^
 ||usr.trava.io^
 ||usrattr.ameba.jp^
@@ -255013,6 +255282,7 @@
 ||utmtmkfjbitxzlhijfce.top^
 ||utnbfoeokjxuz.website^
 ||utnrm.luminox.com^
+||utoken.umeng.com^
 ||utop.ir^
 ||utopclick.com^
 ||utopiaband.net^
@@ -255513,6 +255783,8 @@
 ||v.9y88.com^
 ||v.ad.xelements.cn^
 ||v.adblockultimate.net^
+||v.adintl.cn^
+||v.adx.hubcloud.com.cn^
 ||v.angha.me^
 ||v.cameo.com^
 ||v.cdn4.life^
@@ -255521,6 +255793,7 @@
 ||v.dengbaozx.cn^
 ||v.dlski.space^
 ||v.e7002.com^
+||v.gdt.qq.com^
 ||v.ipinfo.io^
 ||v.jntxst.cn^
 ||v.kidoz.net^
@@ -255612,12 +255885,14 @@
 ||v2.da.mgtv.com^
 ||v2.diva.sa^
 ||v2.divalenses.com^
+||v2.gdt.qq.com^
 ||v2.jiathis.com^
 ||v2.phb123.com^
 ||v2.pixel.djp.data.newscorp.com^
 ||v2.pixel.hrprclp.data.newscorp.com^
 ||v2.pixel.nukp.data.newscorp.com^
 ||v2.pixel.nypp.data.newscorp.com^
+||v2.reachmax.cn^
 ||v2.rottne.com^
 ||v2.securybrowse.com^
 ||v2.uyan.cc^
@@ -255631,6 +255906,7 @@
 ||v2cigs.com^
 ||v2e5kim4o.com^
 ||v2html.atm.youku.com^
+||v2mi.gdt.qq.com^
 ||v2profit.com^
 ||v2server.girorganic.com^
 ||v2st.shinobi.jp^
@@ -255642,12 +255918,14 @@
 ||v3-dc-ad.ixigua.com^
 ||v3-reading-ad.qznovelvod.com.230b2a2545cfa773.queniubg.com^
 ||v3-reading-ad.qznovelvod.com^
+||v3.gdt.qq.com^
 ||v3.jiathis.com^
 ||v3.log.schoolyear.app^
 ||v3.ynvhy1f6iqmeh76kwl75lwcc9v895wk8y.cyou^
 ||v3cdn.net^
 ||v3ekghfm2l.com^
 ||v3i5xkrqgj.data.adobedc.net^
+||v3mi.gdt.qq.com^
 ||v3pnvck24.com^
 ||v4-lm.adukwai.com^
 ||v4.vivayoha.com.br^
@@ -258759,6 +259037,7 @@
 ||volantix.com^
 ||volatileprofit.com^
 ||volatilevessel.com^
+||volc.bj.ad.track.66mobi.com^
 ||volcano98.com^
 ||volcanoesandearthquakes.com^
 ||volceapplog.com^
@@ -259225,6 +259504,7 @@
 ||vs-data.visushop.co.uk^
 ||vs-errors.eightfold.ai^
 ||vs.asianave.com^
+||vs.biz.weibo.com^
 ||vs.funshion.com^
 ||vs.getlevoran.com^
 ||vs.getpuriva.com^
@@ -260716,6 +260996,7 @@
 ||watson.live.com^
 ||watson.microsoft.com^
 ||watson.telemetry.microsoft.com.nsatc.net^
+||watson.telemetry.microsoft.com^
 ||watsonc.events.data.microsoft.com^
 ||watteauracoons.cyou^
 ||wattlesschapellrons.info^
@@ -262398,6 +262679,7 @@
 ||webunder.ru^
 ||webuysupplystore.mooo.com^
 ||webvdelpqtncq.website^
+||webview.unityads.unity3d.com^
 ||webvisor.com^
 ||webvisor.org^
 ||webvisor.ru^
@@ -263317,6 +263599,7 @@
 ||widgets.monito.com^
 ||widgets.oddschecker.com^
 ||widgets.openli.com^
+||widgets.outbrain.com^
 ||widgets.pinterest.com^
 ||widgets.planeta.ru^
 ||widgets.progrids.com^
@@ -263501,6 +263784,7 @@
 ||win-tails-casino.fr^
 ||win-unique-online.fr^
 ||win-winfuture.cn^
+||win.gdt.qq.com^
 ||win.staticstuff.net^
 ||win.tanglego.com^
 ||win10-trt.msedge.net^
@@ -264148,6 +264432,7 @@
 ||wmyrgllrwazum.site^
 ||wmyvsfxygztgu.website^
 ||wmzona.com^
+||wn.x.jd.com^
 ||wn4x4bzhx.com^
 ||wn68din.cn^
 ||wnaarluogbbrw.site^
@@ -264974,6 +265259,7 @@
 ||ws.push-notifs.com^
 ||ws.sahibinden.com^
 ||ws.sj.qq.com^
+||ws.tapjoyads.com^
 ||ws.walla.co.il^
 ||ws.wenshenxiu.com^
 ||ws.winningstate.com^
@@ -265295,6 +265581,7 @@
 ||wuzameda.net^
 ||wuzanjo.online^
 ||wuzbhjpvsf.com^
+||wv.inner-active.mobi^
 ||wv26d.cn^
 ||wvbcoi.tui.ch^
 ||wvdfr.trespass.com^
@@ -267070,6 +267357,7 @@
 ||wxhiojortldjyegtkx.bid^
 ||wxhkdcxdhjv.biz^
 ||wxikfd89f.com^
+||wximg.wxs.qq.com^
 ||wxjtuafxsfuww.website^
 ||wxkhhw.lens-labo.com^
 ||wxlagame.com^
@@ -267638,6 +267926,7 @@
 ||xbzcorkefbfrl.site^
 ||xbzzzx.com^
 ||xc.08an.com^
+||xc.gdt.qq.com^
 ||xc.macd.cn^
 ||xc5r5huxrr.com^
 ||xc6ofex1mmj3i33ufgg4zq21t.rest^
@@ -268151,6 +268440,7 @@
 ||xiaojifly.cn^
 ||xiaomeihq.info^
 ||xiaomengquan.cn^
+||xiaomi-dtv.m.cn.miaozhen.com^
 ||xiaomifood.cn^
 ||xiaopinwo.com^
 ||xiaoqurong.com^
@@ -272756,6 +273046,7 @@
 ||yulecheng.tmdss.com^
 ||yulonginvest.com.cn^
 ||yulveranok.com^
+||yumao.puata.info^
 ||yumcs.xiaohuau.xyz^
 ||yume.com^
 ||yumemoba.jp^
@@ -274100,6 +274391,7 @@
 ||zetunndncrbrf.online^
 ||zetusripwrecl.website^
 ||zety.de^
+||zeus.ad.xiaomi.com^
 ||zeus.developershed.com^
 ||zeus.olympiakids.pl^
 ||zeus303.site^
