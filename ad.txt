@@ -1,6 +1,6 @@
 ! Title: Merged Ad Block List
-! Last updated: 2026-12-30 13:58:42 UTC
-! Total rules: 277616
+! Last updated: 2026-12-31 00:02:08 UTC
+! Total rules: 277629
 
 *-ad.sm.cn*
 *-ad.video.yximgs.com*
@@ -38905,6 +38905,7 @@
 ||bjtrr.stellaandjules.com^
 ||bjuaivwbdktzz.online^
 ||bjuojadykz.com^
+||bjuser.jpush.cn^
 ||bjuvux.andgino.jp^
 ||bjvhcjulwwnmk.space^
 ||bjvvqu.cn^
@@ -46990,6 +46991,8 @@
 ||ce.adsdomaintracking.com^
 ||ce.chi.com^
 ||ce16f0cf56.com^
+||ce3e75d5-ipv6.jpush.cn^
+||ce3e75d5.jpush.cn^
 ||ce4f19e315.com^
 ||ce6498e264.com^
 ||ce9be386c2.com^
@@ -52769,6 +52772,7 @@
 ||config.exceptionless.io^
 ||config.inbold.com^
 ||config.inmobi.com^
+||config.jpush.cn^
 ||config.parsely.com^
 ||config.prevtech.com.br^
 ||config.push.sogou.com^
@@ -108027,6 +108031,7 @@
 ||im25r8olb.com^
 ||im2txpc0v0.data.adobedc.net^
 ||im360.sentry.cloudlinux.com^
+||im64.jpush.cn^
 ||ima.infinityperspectives.com^
 ||ima3vpaid.appspot.com^
 ||imadedinner.net^
@@ -186753,6 +186758,7 @@
 ||s.jomla.ae^
 ||s.jomla.sa^
 ||s.jorinde-shop.com^
+||s.jpush.cn^
 ||s.jpwrwxvm.com^
 ||s.jt168.com.tw^
 ||s.jummnert.com^
@@ -203159,6 +203165,7 @@
 ||sirsplajp.com^
 ||sirupedspitz.click^
 ||sirupsdugdug.com^
+||sis-ipv6.jpush.cn^
 ||sis.facesittingbbw.com^
 ||sis.timezooltd.com^
 ||sis.wesrki2bil.info^
@@ -216921,6 +216928,8 @@
 ||ssp-bcc-ads.com^
 ||ssp-lb-do-eu3.taxssp.com^
 ||ssp-prod-eastus-nonmutt.trafficmanager.net^
+||ssp-sdk-api.jiguang.cn^
+||ssp-sdk-status.jiguang.cn^
 ||ssp-statistics.dsp.nt.technology^
 ||ssp.08160.cn^
 ||ssp.1nmob.com^
@@ -229329,6 +229338,7 @@
 ||stats-gw.proxyclick.com^
 ||stats-halle.mo-mails.de^
 ||stats-iobit-com.us-east-1.elasticbeanstalk.com^
+||stats-ipv6.jpush.cn^
 ||stats-lnssloryh4vs36.jgirl.co^
 ||stats-macommune.ii-servers.net^
 ||stats-mainnet.magiceden.io^
@@ -230191,6 +230201,7 @@
 ||stats.jotex.se^
 ||stats.jove.com^
 ||stats.jpchd.veraxen.com^
+||stats.jpush.cn^
 ||stats.jsbible.com^
 ||stats.jtrees.io^
 ||stats.jun-etan.com^
@@ -250656,6 +250667,7 @@
 ||tshuxi.bbqguys.com^
 ||tshvyovuuyxyh.site^
 ||tsihbeldtbuwr.space^
+||tsis.jpush.cn^
 ||tsiwoulukdlike.org^
 ||tsj0.madeindesign.com^
 ||tsjt0k8wa.com^
@@ -255441,6 +255453,7 @@
 ||user-stats.rbl.ms^
 ||user.citinow.com^
 ||user.headlines.pw^
+||user.jpush.cn^
 ||user.mustaqimkhan.com^
 ||user.offthehook.net.au^
 ||user.proofbox.co^
